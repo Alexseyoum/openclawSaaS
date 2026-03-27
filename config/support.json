@@ -1,0 +1,11 @@
+{
+  "feedback": {
+    "adminTelegramId": "338368948",
+    "logFile": "/home/sysadmin/openclaw-instances/tesfa-dashboard-investor/workspace/data/feedback/inbox.jsonl"
+  },
+  "billing": {
+    "databasePath": "/home/sysadmin/openclaw-instances/tesfa-dashboard-investor/workspace/data/billing/usage.sqlite",
+    "plansFile": "/home/sysadmin/openclaw-instances/tesfa-dashboard-investor/workspace/config/billing_plans.json",
+    "entitlementsFile": "/home/sysadmin/openclaw-instances/tesfa-dashboard-investor/workspace/config/customer_entitlements.json"
+  }
+}

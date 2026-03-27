@@ -1,0 +1,16 @@
+{
+  "event_types": [
+    "idea_validation",
+    "prd_generation",
+    "landing_page_request",
+    "code_generation",
+    "deployment_help",
+    "github_setup",
+    "vercel_setup",
+    "feedback_submission",
+    "support_request",
+    "off_topic_refusal",
+    "system_error",
+    "smoke_test"
+  ]
+}

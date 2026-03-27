@@ -1,0 +1,24 @@
+{
+  "users": {
+    "338368948": {
+      "plan": "operator",
+      "status": "active",
+      "billing_mode": "internal_admin",
+      "start_date": "2026-03-01",
+      "overrides": {
+        "ignore_limits": true
+      },
+      "notes": "Tesfa admin"
+    },
+    "327458960": {
+      "plan": "build",
+      "status": "active",
+      "billing_mode": "pilot",
+      "start_date": "2026-03-01",
+      "overrides": {
+        "ignore_limits": false
+      },
+      "notes": "Senior dev / pilot user"
+    }
+  }
+}

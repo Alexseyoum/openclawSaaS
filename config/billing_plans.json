@@ -1,0 +1,54 @@
+{
+  "plans": {
+    "starter": {
+      "display_name": "Starter",
+      "active": true,
+      "monthly_request_cap": 150,
+      "monthly_cost_cap_usd": 5.0,
+      "features": [
+        "idea_validation",
+        "prd_generation",
+        "light_iterations"
+      ],
+      "soft_warning_threshold": 0.8,
+      "block_at_limit": true
+    },
+    "build": {
+      "display_name": "Build",
+      "active": true,
+      "monthly_request_cap": 500,
+      "monthly_cost_cap_usd": 20.0,
+      "features": [
+        "idea_validation",
+        "prd_generation",
+        "code_generation",
+        "github_guidance",
+        "deploy_guidance"
+      ],
+      "soft_warning_threshold": 0.8,
+      "block_at_limit": true
+    },
+    "operator": {
+      "display_name": "Operator",
+      "active": true,
+      "monthly_request_cap": 1500,
+      "monthly_cost_cap_usd": 75.0,
+      "features": [
+        "idea_validation",
+        "prd_generation",
+        "code_generation",
+        "github_guidance",
+        "deploy_guidance",
+        "priority_support",
+        "launch_ops_guidance"
+      ],
+      "soft_warning_threshold": 0.85,
+      "block_at_limit": true
+    }
+  },
+  "defaults": {
+    "plan": "starter",
+    "channel": "telegram",
+    "period": "monthly"
+  }
+}
